@@ -1,5 +1,5 @@
 const API_URL =
-  import.meta.env.VITE_API_URL || "https://heavy-onions-pull.loca.lt/api";
+  import.meta.env.VITE_API_URL || import.meta.env.VITE_DEV_SERVER_URL || "https://test-passkey.onrender.com/api";
 
 export async function api(path, options = {}) {
   const token = localStorage.getItem("token");
